@@ -1,0 +1,21 @@
+Airline,Destination,Status,Count
+Alaska,Los Angeles,On Time,497
+Alaska,Los Angeles,Delayed,62
+Alaska,Phoenix,On Time,221
+Alaska,Phoenix,Delayed,12
+Alaska,San Diego,On Time,212
+Alaska,San Diego,Delayed,20
+Alaska,San Francisco,On Time,503
+Alaska,San Francisco,Delayed,102
+Alaska,Seattle,On Time,1841
+Alaska,Seattle,Delayed,305
+AM West,Los Angeles,On Time,694
+AM West,Los Angeles,Delayed,117
+AM West,Phoenix,On Time,4840
+AM West,Phoenix,Delayed,415
+AM West,San Diego,On Time,383
+AM West,San Diego,Delayed,65
+AM West,San Francisco,On Time,320
+AM West,San Francisco,Delayed,129
+AM West,Seattle,On Time,201
+AM West,Seattle,Delayed,61
